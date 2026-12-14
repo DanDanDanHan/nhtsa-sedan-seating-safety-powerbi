@@ -1,4 +1,4 @@
-# nhtsa-sedan-seating-safety-powerbi
+# Where Is the Safest Place to Sit in a Sedan? (Power BI Analysis)
 Power BI analysis of fatal and non-fatal injury rates by sedan seating position using 2024 NHTSA FARS data.
 ## Data Source & License
 * **Dataset:** [2024 Fatality Analysis Reporting System (FARS)](https://www.nhtsa.gov/file-downloads?p=nhtsa/downloads/FARS/2024/National/), published by the National Highway Traffic Safety Administration (NHTSA), U.S. Department of Transportation.
