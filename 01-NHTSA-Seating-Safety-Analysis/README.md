@@ -74,4 +74,4 @@ Note: FARS contains records associated with fatal motor vehicle crashes and shou
 
 ## Dashboard Preview
 
-![Dashboard Overview](screenshots/dashboard_overview.png)
+![Dashboard Overview](dashboard_overview.png)
