@@ -1,28 +1,68 @@
-# Where Is the Safest Place to Sit in a Sedan? (Power BI Analysis)
-Power BI analysis of fatal and non-fatal injury rates by sedan seating position using 2024 NHTSA FARS data.
-## Data Source & License
-* **Dataset:** [2024 Fatality Analysis Reporting System (FARS)](https://www.nhtsa.gov/file-downloads?p=nhtsa/downloads/FARS/2024/National/), published by the National Highway Traffic Safety Administration (NHTSA), U.S. Department of Transportation.
-* **Data License:** Public Domain (U.S. Federal Government work under 17 U.S.C. § 105; freely available for public use and distribution per [NHTSA Terms of Use](https://www.nhtsa.gov/about-nhtsa/terms-use)).
-* **Dashboard & Code License:** This Power BI report and analysis are licensed under the MIT License (see `LICENSE` file).
 
-# Where Is the Safest Place to Sit in a Sedan? (Power BI Analysis)
+# Power BI Portfolio
 
-## Project Overview
-An interactive Power BI dashboard analyzing **fatal and non-fatal injury rates by seating position in fatal sedan crashes**, based on **2024 NHTSA FARS (Fatality Analysis Reporting System)** data.
+Welcome to my Power BI portfolio repository. This collection showcases dashboards and analytics projects that demonstrate my skills in data visualization, business intelligence, data modeling, and storytelling.
 
-## Key Findings
-* **Driver Seat:** Highest fatality rate and greatest risk of fatal injury among all seating positions.
-* **Front Passenger Seat:** Lower fatality rate than the driver seat, with moderate injury and fatality risk.
-* **Rear Left Seat:** Relatively low fatality and injury rates, making it one of the safer seating positions.
-* **Rear Middle Seat:** Lowest fatality rate (most likely to survive), but the highest non-fatal injury rate—meaning injuries remain common.
-* **Rear Right Seat:** Lower fatality rate than front-row seats, with a higher non-fatal injury rate than other rear seats.
+I build dashboards that transform complex datasets into meaningful insights, helping stakeholders make informed decisions through interactive reporting and analysis.
 
-### Summary Takeaway
-Rear seating positions generally showed lower fatality rates than front seating positions, suggesting a survival advantage in fatal crashes. However, **no single seat was safest across both fatal and non-fatal outcomes**.
+## About Me
 
-## Dashboard Preview
-![Sedan Safety Dashboard Overview](dashboard_overview.png)
+I am a Data Administration Analyst with experience in:
 
-## How to Explore This Project
-1. Download the `.pbix` file from this repository.
-2. Open it in **Power BI Desktop** (free on Windows; no work or school sign-in required).
+- Power BI
+- DAX
+- Power Query
+- SAS
+- SQL
+- Tableau
+- Data Modeling
+- Data Visualization
+- Dashboard Design
+- KPI Reporting
+- Business Intelligence
+
+My projects focus on turning operational, public-sector, and analytical data into actionable insights through effective dashboard design and reporting.
+
+---
+
+## Tools & Technologies
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SAS](https://img.shields.io/badge/SAS-005CAA?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+# Projects
+
+## Project 1: NHTSA Sedan Seating Safety Analysis
+
+### Overview
+
+This Power BI dashboard analyzes occupant safety outcomes in sedan passenger vehicles using NHTSA Fatality Analysis Reporting System (FARS) data.
+
+The report compares fatal and non-fatal injury rates across seating positions to identify which seats are associated with greater occupant safety.
+
+### Key Insights
+
+- Driver seat showed the highest fatality rate.
+- Rear middle seat showed the highest non-fatal injury rate.
+- Rear seating positions generally experienced lower fatality risk than front seating positions.
+- Interactive visuals allow comparison of occupant outcomes by seating position.
+
+### Skills Demonstrated
+
+- Power BI
+- DAX
+- Data Modeling
+- Dashboard Design
+- Data Visualization
+- Data Storytelling
+
+📂 **View Project:** [01-NHTSA-Seating-Safety-Analysis](./01-NHTSA-Seating-Safety-Analysis)
+
+---
